@@ -10,7 +10,7 @@ Tiene craneo
 [<u>Visita el zoo de Barcelona</u>](https://zoobarcelona.cat/es)
 
 | ESPECIE | Nombre | Tamaño|
-|---|---|---|
+|---|---|:---:|
 | Lubina | Dicentrarchus labrax | 36 cm |
 | Rodaballo | Scophthalmus maximus | 20 cm |
 | Merluza | Merluccius merluccius | 27 cm |
